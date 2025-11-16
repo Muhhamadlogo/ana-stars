@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Telegram Stars — ANA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <div class="logo">ANA <span class="stars">⭐</span></div>
+      <div class="nav-links">
+        <a href="index.html">Главная</a>
+        <a href="stars.html">Stars</a>
+        <a href="premium.html">Premium</a>
+        <a href="nft.html">NFT</a>
+        <a href="about.html">О нас</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container" style="padding-top:100px;">
+    <h1 style="text-align:center; margin-bottom:20px;">Telegram Stars</h1>
+    <p style="text-align:center; font-size:1.3rem; color:#aaa;">Покупай звёзды по лучшим ценам!</p>
+
+    <div class="cards" style="margin:50px 0;">
+      <div class="card">
+        <h3>50</h3>
+        <div class="price">27,000 UZS</div>
+        <a href="https://t.me/your_bot?start=buy_stars_payme_pkg_1" class="btn">Payme</a>
+      </div>
+      <div class="card">
+        <h3>100</h3>
+        <div class="price">54,000 UZS</div>
+        <a href="https://t.me/your_bot?start=buy_stars_payme_pkg_2" class="btn">Payme</a>
+      </div>
+      <div class="card">
+        <h3>200</h3>
+        <div class="price">108,000 UZS</div>
+        <a href="https://t.me/your_bot?start=buy_stars_payme_pkg_3" class="btn">Payme</a>
+      </div>
+      <div class="card">
+        <h3>500</h3>
+        <div class="price">270,000 UZS</div>
+        <a href="https://t.me/your_bot?start=buy_stars_payme_pkg_4" class="btn">Payme</a>
+      </div>
+    </div>
+
+    <div style="text-align:center;">
+      <p>Или выбери <strong>своё количество</strong> в боте!</p>
+      <a href="https://t.me/your_bot" class="btn" style="background:#0088cc; color:white;">Открыть бота</a>
+    </div>
+
+    <div class="calculator">
+      <h3>Калькулятор USD → UZS</h3>
+      <p id="rate">Загрузка...</p>
+      <input type="number" id="usd" placeholder="USD" oninput="calculate()">
+      <p id="result"></p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 ANA | <a href="https://t.me/A710M">@A710M</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
