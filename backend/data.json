@@ -1,0 +1,41 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Classic White Tee",
+      "description": "Soft cotton t-shirt",
+      "price": 19.99,
+      "category": "tops",
+      "image_url": ""
+    },
+    {
+      "id": 2,
+      "name": "Denim Jacket",
+      "description": "Relaxed fit denim",
+      "price": 79.0,
+      "category": "outerwear",
+      "image_url": ""
+    },
+    {
+      "id": 3,
+      "name": "Black Sneakers",
+      "description": "Comfort everyday shoes",
+      "price": 69.5,
+      "category": "footwear",
+      "image_url": ""
+    }
+  ],
+  "cart_items": [],
+  "orders": [],
+  "agent_runs": [],
+  "artifacts": [],
+  "agent_traces": [],
+  "seq": {
+    "products": 4,
+    "cart_items": 1,
+    "orders": 1,
+    "agent_runs": 1,
+    "artifacts": 1,
+    "agent_traces": 1
+  }
+}
